@@ -19,6 +19,11 @@ RewriteBase /
 RewriteCond %{HTTP_HOST} ^www\.gaecchimounet\.fr$ [NC]
 RewriteRule ^ https://gaecchimounet.fr%{REQUEST_URI} [R=301,L,NE]
 
+# Redirige les anciennes adresses vers les pages publiques actuelles.
+RewriteRule ^mentionslegales(?:\.html)?/?$ /mentions-legales [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+index\.html[?\s]
+RewriteRule ^index\.html$ / [R=301,L]
+
 # Sert les fichiers et dossiers existants normalement.
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d

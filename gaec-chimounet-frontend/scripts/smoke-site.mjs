@@ -90,6 +90,17 @@ if (isStaging ? !robots.includes("Disallow: /") : !robots.includes("Sitemap:")) 
 }
 
 if (!isStaging) {
+    for (const [path, destination] of [
+        ["/mentionslegales", "/mentions-legales"],
+        ["/index.html", "/"],
+    ]) {
+        const response = await fetch(`${baseUrl}${path}`, { redirect: "manual" });
+        const location = response.headers.get("location");
+        if (response.status !== 301 || !location || new URL(location, baseUrl).href !== `${baseUrl}${destination}`) {
+            throw new Error(`${path} ne redirige pas de façon permanente vers ${destination}.`);
+        }
+    }
+
     const sitemapResponse = await fetch(`${baseUrl}/sitemap.xml`, {
         redirect: "error",
     });
