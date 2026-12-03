@@ -1,0 +1,48 @@
+Options -MultiViews
+
+<IfModule mod_setenvif.c>
+    SetEnvIf Request_URI "^/(?:admin|_seo)(?:/|$)" noindex=1
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(avif|gif|jpe?g|png|svg|webp)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+
+    Header set X-Robots-Tag "noindex, nofollow" env=noindex
+</IfModule>
+
+RewriteEngine On
+RewriteBase /
+
+# Une seule adresse publique évite que Google voie deux copies du site.
+RewriteCond %{HTTP_HOST} ^www\.gaecchimounet\.fr$ [NC]
+RewriteRule ^ https://gaecchimounet.fr%{REQUEST_URI} [R=301,L,NE]
+
+# Redirige les anciennes adresses vers les pages publiques actuelles.
+RewriteRule ^mentionslegales(?:\.html)?/?$ /mentions-legales [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+index\.html[?\s]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Sert les fichiers et dossiers existants normalement.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Chaque page publique reçoit un document HTML avec ses propres métadonnées.
+RewriteRule ^$ index.html [L]
+RewriteRule ^galerie/?$ _seo/galerie.html [L]
+RewriteRule ^recettes/?$ _seo/recettes.html [L]
+RewriteRule ^produits/?$ _seo/produits.html [L]
+RewriteRule ^contact/?$ _seo/contact.html [L]
+RewriteRule ^mentions-legales/?$ _seo/mentions-legales.html [L]
+RewriteRule ^politique-de-confidentialite/?$ _seo/politique-de-confidentialite.html [L]
+
+# Seules les recettes réellement publiées et générées pendant le build existent.
+RewriteCond %{DOCUMENT_ROOT}/_seo/recipes/$1.html -f
+RewriteRule ^recettes/([a-z0-9-]+)/?$ _seo/recipes/$1.html [L,NC]
+
+# Le back-office reste une application React, mais ne doit jamais être indexé.
+RewriteRule ^admin(?:/.*)?$ index.html [L,NC]
+
+# Toute autre adresse conserve une vraie réponse 404 au lieu d'une « soft 404 ».

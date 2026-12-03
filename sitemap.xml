@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gaecchimounet.fr/</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/galerie</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/produits</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/contact</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/mentions-legales</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/politique-de-confidentialite</loc>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/veloute-asperges-petits-pois-menthe</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/veloutefrais-b18f50ab.webp</image:loc>
+      <image:title>Velouté d’asperges et petits pois à la menthe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/quiche-sans-pate-asperges-petits-pois</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/recette-quiche-sans-pate-asperges-vertes-jambon-9c8db0c2.webp</image:loc>
+      <image:title>Quiche sans pâte aux asperges et petits pois</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/risotto-petits-pois-epinards-citron</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/risotto-petits-pois-epinards-citron.webp?v=1</image:loc>
+      <image:title>Risotto aux petits pois, épinards et citron</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/salade-tiede-feves-radis-chevre-frais</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/salade-tiede-feves-radis-chevre-frais.webp?v=1</image:loc>
+      <image:title>Salade tiède de fèves, radis et chèvre frais</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/navets-nouveaux-glaces-miel-thym</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/navets-nouveaux-glaces-miel-thym.webp?v=1</image:loc>
+      <image:title>Navets nouveaux glacés au miel et au thym</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/omelette-blettes-herbes-fraiches</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/omelette-blettes-herbes-fraiches.webp?v=1</image:loc>
+      <image:title>Omelette aux blettes et aux herbes fraîches</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/pesto-fanes-radis-amandes</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/pesto-fanes-radis-amandes.webp?v=1</image:loc>
+      <image:title>Pesto de fanes de radis aux amandes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/galettes-carottes-nouvelles-cumin</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/galettes-carottes-nouvelles-cumin.webp?v=1</image:loc>
+      <image:title>Galettes de carottes nouvelles au cumin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/crumble-sale-epinards-chevre</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/crumble-sale-epinards-chevre.webp?v=1</image:loc>
+      <image:title>Crumble salé aux épinards et au chèvre</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/asperges-roties-oeuf-mollet-chapelure-citronnee</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/asperges-roties-oeuf-mollet-chapelure-citronnee.webp?v=1</image:loc>
+      <image:title>Asperges rôties, œuf mollet et chapelure citronnée</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/ratatouille-mijotee-aux-herbes</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/ratatouillemijote-1653929182-article-af5519be.png</image:loc>
+      <image:title>Ratatouille mijotée aux herbes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/legumes-soleil-rotis-creme-feta-menthe</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/1775693610842-jueve71s-fd3e5259.avif</image:loc>
+      <image:title>Légumes du soleil rôtis, crème de feta et menthe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/tian-courgettes-tomates-aubergines</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/tian-courgettes-tomates-aubergines.webp?v=1</image:loc>
+      <image:title>Tian de courgettes, tomates et aubergines</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/gaspacho-tomates-concombre-basilic</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/gaspacho-tomates-concombre-basilic.webp?v=1</image:loc>
+      <image:title>Gaspacho de tomates, concombre et basilic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/courgettes-farcies-quinoa-herbes</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/courgettes-farcies-quinoa-herbes.webp?v=1</image:loc>
+      <image:title>Courgettes farcies au quinoa et aux herbes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/poivrons-grilles-marines-ail</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/poivrons-grilles-marines-ail.webp?v=1</image:loc>
+      <image:title>Poivrons grillés marinés à l’ail</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/salade-tomates-haricots-verts-noisettes</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/salade-tomates-haricots-verts-noisettes.webp?v=1</image:loc>
+      <image:title>Salade de tomates et haricots verts aux noisettes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/beignets-courgette-mais</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/beignets-courgette-mais.webp?v=1</image:loc>
+      <image:title>Beignets de courgette au maïs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/aubergines-roties-yaourt-sesame</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/aubergines-roties-yaourt-sesame.webp?v=1</image:loc>
+      <image:title>Aubergines rôties, sauce au yaourt et sésame</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/tarte-fine-tomates-moutarde</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/tarte-fine-tomates-moutarde.webp?v=1</image:loc>
+      <image:title>Tarte fine aux tomates et à la moutarde</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/veloute-potimarron-carotte-noisettes</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/veloute-noisette-carotte-potimarron-22f6de61.jpg</image:loc>
+      <image:title>Velouté de potimarron, carotte et noisettes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/gratin-butternut-poireaux</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/butternut-squash-gratin-with-chestnuts-step-1-683x1024-6e9a2b2c.webp</image:loc>
+      <image:title>Gratin de butternut et poireaux</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/curry-courge-pois-chiches</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/curry-courge-pois-chiches.webp?v=1</image:loc>
+      <image:title>Curry de courge et pois chiches</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/parmentier-lentilles-patate-douce</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/parmentier-lentilles-patate-douce.webp?v=1</image:loc>
+      <image:title>Parmentier de lentilles et patate douce</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/salade-betteraves-pomme-noix</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/salade-betteraves-pomme-noix.webp?v=1</image:loc>
+      <image:title>Salade de betteraves, pomme et noix</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/tarte-poireaux-chevre</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/tarte-poireaux-chevre.webp?v=1</image:loc>
+      <image:title>Tarte aux poireaux et au chèvre</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/risotto-potimarron-sauge</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/risotto-potimarron-sauge.webp?v=1</image:loc>
+      <image:title>Risotto de potimarron à la sauge</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/chou-rouge-braise-pommes</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/chou-rouge-braise-pommes.webp?v=1</image:loc>
+      <image:title>Chou rouge braisé aux pommes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/courge-spaghetti-sauce-tomate-olives</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/courge-spaghetti-sauce-tomate-olives.webp?v=1</image:loc>
+      <image:title>Courge spaghetti à la sauce tomate et aux olives</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/poelee-champignons-courge-persil</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/poelee-champignons-courge-persil.webp?v=1</image:loc>
+      <image:title>Poêlée de champignons, courge et persil</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/gratin-chou-fleur-bechamel-legere</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/gratin-de-chou-fleur-et-bechamel-legere-edaq-1200-aa4fc091.webp</image:loc>
+      <image:title>Gratin de chou-fleur à la béchamel légère</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/carottes-panais-rotis-miel-thym</loc>
+    <lastmod>2026-09-10</lastmod>
+    <image:image>
+      <image:loc>https://ebvjdhpqbhlknamosnqm.supabase.co/storage/v1/object/public/medias/recipes/panais-au-four-carotte-thym-et-miel-ef78774a.webp</image:loc>
+      <image:title>Carottes et panais rôtis au miel et au thym</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/soupe-poireaux-pommes-terre</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/soupe-poireaux-pommes-terre.webp?v=1</image:loc>
+      <image:title>Soupe de poireaux et pommes de terre</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/potee-vegetale-chou-legumes-racines</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/potee-vegetale-chou-legumes-racines.webp?v=1</image:loc>
+      <image:title>Potée végétale au chou et aux légumes racines</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/tarte-tatin-oignons-confits</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/tarte-tatin-oignons-confits.webp?v=1</image:loc>
+      <image:title>Tarte tatin aux oignons confits</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/poireaux-vinaigrette-noisettes</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/poireaux-vinaigrette-noisettes.webp?v=1</image:loc>
+      <image:title>Poireaux vinaigrette aux noisettes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/puree-celeri-rave-pommes-terre</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/puree-celeri-rave-pommes-terre.webp?v=1</image:loc>
+      <image:title>Purée de céleri-rave et pommes de terre</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/chou-kale-saute-ail-citron</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/chou-kale-saute-ail-citron.webp?v=1</image:loc>
+      <image:title>Chou kale sauté à l’ail et au citron</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/endives-braisees-orange</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/endives-braisees-orange.webp?v=1</image:loc>
+      <image:title>Endives braisées à l’orange</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gaecchimounet.fr/recettes/croquettes-chou-fleur-curry</loc>
+    <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://gaecchimounet.fr/img/recipes/croquettes-chou-fleur-curry.webp?v=1</image:loc>
+      <image:title>Croquettes de chou-fleur au curry</image:title>
+    </image:image>
+  </url>
+</urlset>
