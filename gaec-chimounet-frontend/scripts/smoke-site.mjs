@@ -91,6 +91,7 @@ if (isStaging ? !robots.includes("Disallow: /") : !robots.includes("Sitemap:")) 
 
 if (!isStaging) {
     for (const [path, destination] of [
+        ["/apropos.html", "/contact"],
         ["/mentionslegales", "/mentions-legales"],
         ["/index.html", "/"],
     ]) {
